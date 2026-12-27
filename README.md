@@ -3,7 +3,7 @@
 Full-Stack Developer, Systems Builder & Simracing Software Creator based in Spain.  
 I love building modern web applications, desktop software, and high-performance racing tools. Driven by curiosity and the mindset of **getting 1% better every single day**.
 
-🌐 **Portfolio:** [killiantr.vercel.app](https://killiantr.vercel.app)  
+🌐 **Portfolio:** [killiantr.dev](https://killiantr.dev)  
 🏎️ **Flagship Project:** [pitwindow.app](https://pitwindow.app)  
 💼 **LinkedIn:** [linkedin.com/in/killiantorrell](https://www.linkedin.com/in/killiantorrell)
 
@@ -54,11 +54,11 @@ I love building modern web applications, desktop software, and high-performance 
 
 ## 📢 Social & Connect  
 
-- 🌐 Portfolio: [killiantr.vercel.app](https://killiantr.vercel.app)  
+- 🌐 Portfolio: [killiantr.dev](https://killiantr.dev)  
 - 🏎️ PitWindow: [pitwindow.app](https://pitwindow.app)  
 - 🏁 StradiFans: [stradifans.vercel.app](https://stradifans.vercel.app)  
 - 💬 Discord: [Join the Community](https://discord.gg/MJmPrC2sNZ)  
 - 💼 LinkedIn: [Killian Torrell](https://www.linkedin.com/in/killiantorrell)  
 - 🎨 Behance: [Killian Torrell](https://www.behance.net/vznumdis)  
 - ☕ Patreon: [DTM HUD Simracing](https://www.patreon.com)  
-- 📬 Contact: [Send a message](https://killiantr.vercel.app/#contacto)  
+- 📬 Contact: [Send a message](https://killiantr.dev/#contacto)  
